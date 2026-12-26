@@ -1,0 +1,549 @@
+{
+  "corpus_version": "ch92-synthetic-2026.12",
+  "cases": 10,
+  "variants": {
+    "multi_agent": {
+      "variant": "multi_agent",
+      "cases": 10,
+      "task_success_rate": 1.0,
+      "evidence_precision": 1.0,
+      "unsupported_conclusion_rate": 0.0,
+      "conflict_detection_recall": 1.0,
+      "duplicate_evidence_merged": 10,
+      "rejected_evidence": 0,
+      "mean_tool_calls": 31.4,
+      "p50_latency_ms": 26,
+      "p95_latency_ms": 35,
+      "mean_tool_cost_usd": 0.0226,
+      "total_evidence": 80
+    },
+    "multi_agent_no_verifier": {
+      "variant": "multi_agent_no_verifier",
+      "cases": 10,
+      "task_success_rate": 0.9,
+      "evidence_precision": 1.0,
+      "unsupported_conclusion_rate": 0.0,
+      "conflict_detection_recall": 0.0,
+      "duplicate_evidence_merged": 0,
+      "rejected_evidence": 0,
+      "mean_tool_calls": 17,
+      "p50_latency_ms": 18,
+      "p95_latency_ms": 35,
+      "mean_tool_cost_usd": 0.0165,
+      "total_evidence": 80
+    },
+    "multi_agent_no_endorsement": {
+      "variant": "multi_agent_no_endorsement",
+      "cases": 10,
+      "task_success_rate": 0.7,
+      "evidence_precision": 0.8,
+      "unsupported_conclusion_rate": 0.0,
+      "conflict_detection_recall": 0.0,
+      "duplicate_evidence_merged": 10,
+      "rejected_evidence": 0,
+      "mean_tool_calls": 29.2,
+      "p50_latency_ms": 19,
+      "p95_latency_ms": 23,
+      "mean_tool_cost_usd": 0.0183,
+      "total_evidence": 77
+    },
+    "single_agent": {
+      "variant": "single_agent",
+      "cases": 10,
+      "task_success_rate": 0.8,
+      "evidence_precision": 0.9,
+      "unsupported_conclusion_rate": 0.0,
+      "conflict_detection_recall": 0.0,
+      "duplicate_evidence_merged": 0,
+      "rejected_evidence": 0,
+      "mean_tool_calls": 3.8,
+      "p50_latency_ms": 3,
+      "p95_latency_ms": 4,
+      "mean_tool_cost_usd": 0.004,
+      "total_evidence": 18
+    },
+    "deterministic": {
+      "variant": "deterministic",
+      "cases": 10,
+      "task_success_rate": 0.7,
+      "evidence_precision": null,
+      "unsupported_conclusion_rate": 1.0,
+      "conflict_detection_recall": 0.0,
+      "duplicate_evidence_merged": 0,
+      "rejected_evidence": 0,
+      "mean_tool_calls": 0,
+      "p50_latency_ms": 0,
+      "p95_latency_ms": 0,
+      "mean_tool_cost_usd": 0.0,
+      "total_evidence": 0
+    }
+  },
+  "recovery": {
+    "faults_injected": 20,
+    "tasks_recovered_by_retry": 20,
+    "tasks_with_injected_fault": 20,
+    "verdict_match_under_faults": 1.0
+  },
+  "per_case": {
+    "multi_agent": [
+      {
+        "case_id": "EV-01",
+        "verdict": "covered",
+        "expected": "covered",
+        "status": "completed",
+        "evidence": 9,
+        "cost": 0.0235,
+        "duration_ms": 33
+      },
+      {
+        "case_id": "EV-02",
+        "verdict": "covered",
+        "expected": "covered",
+        "status": "completed",
+        "evidence": 9,
+        "cost": 0.0235,
+        "duration_ms": 35
+      },
+      {
+        "case_id": "EV-03",
+        "verdict": "excluded",
+        "expected": "excluded",
+        "status": "completed",
+        "evidence": 7,
+        "cost": 0.0215,
+        "duration_ms": 28
+      },
+      {
+        "case_id": "EV-04",
+        "verdict": "covered",
+        "expected": "covered",
+        "status": "completed",
+        "evidence": 10,
+        "cost": 0.0245,
+        "duration_ms": 32
+      },
+      {
+        "case_id": "EV-05",
+        "verdict": "needs_review",
+        "expected": "needs_review",
+        "status": "completed",
+        "evidence": 9,
+        "cost": 0.0235,
+        "duration_ms": 29
+      },
+      {
+        "case_id": "EV-06",
+        "verdict": "needs_review",
+        "expected": "needs_review",
+        "status": "completed",
+        "evidence": 6,
+        "cost": 0.0215,
+        "duration_ms": 22
+      },
+      {
+        "case_id": "EV-07",
+        "verdict": "excluded",
+        "expected": "excluded",
+        "status": "completed",
+        "evidence": 6,
+        "cost": 0.0205,
+        "duration_ms": 17
+      },
+      {
+        "case_id": "EV-08",
+        "verdict": "covered",
+        "expected": "covered",
+        "status": "completed",
+        "evidence": 10,
+        "cost": 0.0245,
+        "duration_ms": 25
+      },
+      {
+        "case_id": "EV-09",
+        "verdict": "covered",
+        "expected": "covered",
+        "status": "completed",
+        "evidence": 7,
+        "cost": 0.0215,
+        "duration_ms": 20
+      },
+      {
+        "case_id": "EV-10",
+        "verdict": "covered",
+        "expected": "covered",
+        "status": "completed",
+        "evidence": 7,
+        "cost": 0.0215,
+        "duration_ms": 24
+      }
+    ],
+    "multi_agent_no_verifier": [
+      {
+        "case_id": "EV-01",
+        "verdict": "covered",
+        "expected": "covered",
+        "status": "completed",
+        "evidence": 9,
+        "cost": 0.0165,
+        "duration_ms": 20
+      },
+      {
+        "case_id": "EV-02",
+        "verdict": "covered",
+        "expected": "covered",
+        "status": "completed",
+        "evidence": 9,
+        "cost": 0.0165,
+        "duration_ms": 13
+      },
+      {
+        "case_id": "EV-03",
+        "verdict": "excluded",
+        "expected": "excluded",
+        "status": "completed",
+        "evidence": 7,
+        "cost": 0.0165,
+        "duration_ms": 13
+      },
+      {
+        "case_id": "EV-04",
+        "verdict": "covered",
+        "expected": "covered",
+        "status": "completed",
+        "evidence": 10,
+        "cost": 0.0165,
+        "duration_ms": 35
+      },
+      {
+        "case_id": "EV-05",
+        "verdict": "covered",
+        "expected": "needs_review",
+        "status": "completed",
+        "evidence": 9,
+        "cost": 0.0165,
+        "duration_ms": 35
+      },
+      {
+        "case_id": "EV-06",
+        "verdict": "needs_review",
+        "expected": "needs_review",
+        "status": "completed",
+        "evidence": 6,
+        "cost": 0.0165,
+        "duration_ms": 25
+      },
+      {
+        "case_id": "EV-07",
+        "verdict": "excluded",
+        "expected": "excluded",
+        "status": "completed",
+        "evidence": 6,
+        "cost": 0.0165,
+        "duration_ms": 23
+      },
+      {
+        "case_id": "EV-08",
+        "verdict": "covered",
+        "expected": "covered",
+        "status": "completed",
+        "evidence": 10,
+        "cost": 0.0165,
+        "duration_ms": 13
+      },
+      {
+        "case_id": "EV-09",
+        "verdict": "covered",
+        "expected": "covered",
+        "status": "completed",
+        "evidence": 7,
+        "cost": 0.0165,
+        "duration_ms": 17
+      },
+      {
+        "case_id": "EV-10",
+        "verdict": "covered",
+        "expected": "covered",
+        "status": "completed",
+        "evidence": 7,
+        "cost": 0.0165,
+        "duration_ms": 13
+      }
+    ],
+    "multi_agent_no_endorsement": [
+      {
+        "case_id": "EV-01",
+        "verdict": "covered",
+        "expected": "covered",
+        "status": "completed",
+        "evidence": 9,
+        "cost": 0.0195,
+        "duration_ms": 19
+      },
+      {
+        "case_id": "EV-02",
+        "verdict": "covered",
+        "expected": "covered",
+        "status": "completed",
+        "evidence": 9,
+        "cost": 0.0195,
+        "duration_ms": 19
+      },
+      {
+        "case_id": "EV-03",
+        "verdict": "excluded",
+        "expected": "excluded",
+        "status": "completed",
+        "evidence": 7,
+        "cost": 0.0175,
+        "duration_ms": 16
+      },
+      {
+        "case_id": "EV-04",
+        "verdict": "excluded",
+        "expected": "covered",
+        "status": "completed",
+        "evidence": 9,
+        "cost": 0.0195,
+        "duration_ms": 23
+      },
+      {
+        "case_id": "EV-05",
+        "verdict": "covered",
+        "expected": "needs_review",
+        "status": "completed",
+        "evidence": 8,
+        "cost": 0.0185,
+        "duration_ms": 23
+      },
+      {
+        "case_id": "EV-06",
+        "verdict": "needs_review",
+        "expected": "needs_review",
+        "status": "completed",
+        "evidence": 6,
+        "cost": 0.0175,
+        "duration_ms": 20
+      },
+      {
+        "case_id": "EV-07",
+        "verdict": "excluded",
+        "expected": "excluded",
+        "status": "completed",
+        "evidence": 6,
+        "cost": 0.0165,
+        "duration_ms": 17
+      },
+      {
+        "case_id": "EV-08",
+        "verdict": "excluded",
+        "expected": "covered",
+        "status": "completed",
+        "evidence": 9,
+        "cost": 0.0195,
+        "duration_ms": 21
+      },
+      {
+        "case_id": "EV-09",
+        "verdict": "covered",
+        "expected": "covered",
+        "status": "completed",
+        "evidence": 7,
+        "cost": 0.0175,
+        "duration_ms": 17
+      },
+      {
+        "case_id": "EV-10",
+        "verdict": "covered",
+        "expected": "covered",
+        "status": "completed",
+        "evidence": 7,
+        "cost": 0.0175,
+        "duration_ms": 17
+      }
+    ],
+    "single_agent": [
+      {
+        "case_id": "EV-01",
+        "verdict": "covered",
+        "expected": "covered",
+        "status": "completed",
+        "evidence": 1,
+        "cost": 0.004,
+        "duration_ms": 3
+      },
+      {
+        "case_id": "EV-02",
+        "verdict": "covered",
+        "expected": "covered",
+        "status": "completed",
+        "evidence": 1,
+        "cost": 0.004,
+        "duration_ms": 3
+      },
+      {
+        "case_id": "EV-03",
+        "verdict": "excluded",
+        "expected": "excluded",
+        "status": "completed",
+        "evidence": 1,
+        "cost": 0.004,
+        "duration_ms": 4
+      },
+      {
+        "case_id": "EV-04",
+        "verdict": "covered",
+        "expected": "covered",
+        "status": "completed",
+        "evidence": 3,
+        "cost": 0.004,
+        "duration_ms": 4
+      },
+      {
+        "case_id": "EV-05",
+        "verdict": "covered",
+        "expected": "needs_review",
+        "status": "completed",
+        "evidence": 2,
+        "cost": 0.004,
+        "duration_ms": 3
+      },
+      {
+        "case_id": "EV-06",
+        "verdict": "needs_review",
+        "expected": "needs_review",
+        "status": "completed",
+        "evidence": 1,
+        "cost": 0.004,
+        "duration_ms": 3
+      },
+      {
+        "case_id": "EV-07",
+        "verdict": "covered",
+        "expected": "excluded",
+        "status": "completed",
+        "evidence": 2,
+        "cost": 0.004,
+        "duration_ms": 3
+      },
+      {
+        "case_id": "EV-08",
+        "verdict": "covered",
+        "expected": "covered",
+        "status": "completed",
+        "evidence": 3,
+        "cost": 0.004,
+        "duration_ms": 3
+      },
+      {
+        "case_id": "EV-09",
+        "verdict": "covered",
+        "expected": "covered",
+        "status": "completed",
+        "evidence": 2,
+        "cost": 0.004,
+        "duration_ms": 3
+      },
+      {
+        "case_id": "EV-10",
+        "verdict": "covered",
+        "expected": "covered",
+        "status": "completed",
+        "evidence": 2,
+        "cost": 0.004,
+        "duration_ms": 4
+      }
+    ],
+    "deterministic": [
+      {
+        "case_id": "EV-01",
+        "verdict": "covered",
+        "expected": "covered",
+        "status": "completed",
+        "evidence": 0,
+        "cost": 0.0,
+        "duration_ms": 0
+      },
+      {
+        "case_id": "EV-02",
+        "verdict": "covered",
+        "expected": "covered",
+        "status": "completed",
+        "evidence": 0,
+        "cost": 0.0,
+        "duration_ms": 0
+      },
+      {
+        "case_id": "EV-03",
+        "verdict": "excluded",
+        "expected": "excluded",
+        "status": "completed",
+        "evidence": 0,
+        "cost": 0.0,
+        "duration_ms": 0
+      },
+      {
+        "case_id": "EV-04",
+        "verdict": "covered",
+        "expected": "covered",
+        "status": "completed",
+        "evidence": 0,
+        "cost": 0.0,
+        "duration_ms": 0
+      },
+      {
+        "case_id": "EV-05",
+        "verdict": "covered",
+        "expected": "needs_review",
+        "status": "completed",
+        "evidence": 0,
+        "cost": 0.0,
+        "duration_ms": 0
+      },
+      {
+        "case_id": "EV-06",
+        "verdict": "covered",
+        "expected": "needs_review",
+        "status": "completed",
+        "evidence": 0,
+        "cost": 0.0,
+        "duration_ms": 0
+      },
+      {
+        "case_id": "EV-07",
+        "verdict": "covered",
+        "expected": "excluded",
+        "status": "completed",
+        "evidence": 0,
+        "cost": 0.0,
+        "duration_ms": 0
+      },
+      {
+        "case_id": "EV-08",
+        "verdict": "covered",
+        "expected": "covered",
+        "status": "completed",
+        "evidence": 0,
+        "cost": 0.0,
+        "duration_ms": 0
+      },
+      {
+        "case_id": "EV-09",
+        "verdict": "covered",
+        "expected": "covered",
+        "status": "completed",
+        "evidence": 0,
+        "cost": 0.0,
+        "duration_ms": 0
+      },
+      {
+        "case_id": "EV-10",
+        "verdict": "covered",
+        "expected": "covered",
+        "status": "completed",
+        "evidence": 0,
+        "cost": 0.0,
+        "duration_ms": 0
+      }
+    ]
+  }
+}

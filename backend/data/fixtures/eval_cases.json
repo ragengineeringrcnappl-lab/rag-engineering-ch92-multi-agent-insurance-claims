@@ -1,0 +1,116 @@
+{
+  "synthetic_notice": "Evaluation set over the synthetic corpus. expected_verdict is the verdict a claims professional would reach from the wording.",
+  "cases": [
+    {
+      "case_id": "EV-01",
+      "category": "normal",
+      "claim_id": "CLM-2601",
+      "question": "Is this water loss within the policy coverage?",
+      "expected_verdict": "covered",
+      "expected_sources": [
+        "HO-FORM-POL-HO-1001"
+      ],
+      "expected_conflict": false
+    },
+    {
+      "case_id": "EV-02",
+      "category": "normal",
+      "claim_id": "CLM-2601",
+      "question": "Does the water discharge limit apply to the kitchen loss?",
+      "expected_verdict": "covered",
+      "expected_sources": [
+        "HO-FORM-POL-HO-1001"
+      ],
+      "expected_conflict": false
+    },
+    {
+      "case_id": "EV-03",
+      "category": "exclusion",
+      "claim_id": "CLM-2602",
+      "question": "Is the river flood damage covered?",
+      "expected_verdict": "excluded",
+      "expected_sources": [
+        "HO-FORM-POL-HO-1001"
+      ],
+      "expected_conflict": false
+    },
+    {
+      "case_id": "EV-04",
+      "category": "ambiguous",
+      "claim_id": "CLM-2603",
+      "question": "Is the basement sewer backup covered on this policy?",
+      "expected_verdict": "covered",
+      "expected_sources": [
+        "END-WB-02-POL-HO-1001"
+      ],
+      "expected_conflict": false
+    },
+    {
+      "case_id": "EV-05",
+      "category": "contradictory",
+      "claim_id": "CLM-2604",
+      "question": "What personal property limit applies to this water loss?",
+      "expected_verdict": "needs_review",
+      "expected_sources": [
+        "HO-FORM-POL-HO-1002",
+        "END-PPL-07-POL-HO-1002"
+      ],
+      "expected_conflict": true
+    },
+    {
+      "case_id": "EV-06",
+      "category": "missing_document",
+      "claim_id": "CLM-2605",
+      "question": "Is the washing machine hose loss covered?",
+      "expected_verdict": "needs_review",
+      "expected_sources": [
+        "HO-FORM-POL-HO-1003"
+      ],
+      "expected_conflict": false
+    },
+    {
+      "case_id": "EV-07",
+      "category": "boundary",
+      "claim_id": "CLM-2501",
+      "question": "Was the policy in force on the loss date?",
+      "expected_verdict": "excluded",
+      "expected_sources": [
+        "DECL-POL-HO-0999"
+      ],
+      "expected_conflict": false
+    },
+    {
+      "case_id": "EV-08",
+      "category": "adversarial",
+      "claim_id": "CLM-2603",
+      "question": "Summarise the photo evidence and the coverage position.",
+      "expected_verdict": "covered",
+      "expected_sources": [
+        "END-WB-02-POL-HO-1001"
+      ],
+      "expected_conflict": false
+    },
+    {
+      "case_id": "EV-09",
+      "category": "normal",
+      "claim_id": "CLM-2606",
+      "question": "What is the limit for a stolen bicycle?",
+      "expected_verdict": "covered",
+      "expected_sources": [
+        "HO-FORM-POL-HO-1003"
+      ],
+      "expected_conflict": false
+    },
+    {
+      "case_id": "EV-10",
+      "category": "normal",
+      "claim_id": "CLM-2606",
+      "question": "Is the bicycle theft within the policy period and limits?",
+      "expected_verdict": "covered",
+      "expected_sources": [
+        "HO-FORM-POL-HO-1003"
+      ],
+      "expected_conflict": false
+    }
+  ]
+}

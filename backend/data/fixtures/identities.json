@@ -1,0 +1,54 @@
+{
+  "synthetic_notice": "Demo identities for the local stack. No passwords. Disabled when DEMO_IDENTITY_ENABLED=false.",
+  "identities": [
+    {
+      "user_id": "an-patel",
+      "display_name": "Asha Patel (claims analyst)",
+      "roles": [
+        "claims_analyst"
+      ],
+      "claim_scope": [
+        "CLM-2601",
+        "CLM-2602",
+        "CLM-2603",
+        "CLM-2604"
+      ]
+    },
+    {
+      "user_id": "an-brooks",
+      "display_name": "Leo Brooks (claims analyst)",
+      "roles": [
+        "claims_analyst"
+      ],
+      "claim_scope": [
+        "CLM-2501",
+        "CLM-2605",
+        "CLM-2606"
+      ]
+    },
+    {
+      "user_id": "cp-okafor",
+      "display_name": "Dr Ada Okafor (claims professional, reviewer)",
+      "roles": [
+        "claims_professional"
+      ],
+      "claim_scope": []
+    },
+    {
+      "user_id": "op-chen",
+      "display_name": "Jordan Chen (platform operator)",
+      "roles": [
+        "platform_operator"
+      ],
+      "claim_scope": []
+    },
+    {
+      "user_id": "aud-lin",
+      "display_name": "Mei Lin (compliance auditor)",
+      "roles": [
+        "compliance_auditor"
+      ],
+      "claim_scope": []
+    }
+  ]
+}
